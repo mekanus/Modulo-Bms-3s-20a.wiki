@@ -1,6 +1,6 @@
 ### Atenção este modelo não é um regulador de tensão. Você deve providenciar a tensão de entrada necessária.
 
-As imagens nos links abaixo exibem esquemas de montagem paralelos e em serie. 
+As imagens nos links abaixo exibem esquemas de montagem paralelos e em série. 
 
 **Carga paralela** - Quando a as células estão todas conectadas ao mesmo ponto de entrada da tensão
 
